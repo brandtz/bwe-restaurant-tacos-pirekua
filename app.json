@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Tacos Pirekua",
+    "slug": "tacos-pirekua",
+    "scheme": "tacospirekua",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#D4941A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bweplatform.tacospirekua",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#D4941A"
+      },
+      "package": "com.bweplatform.tacospirekua"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/icon.png",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "@stripe/stripe-react-native",
+        { "merchantIdentifier": "merchant.com.bweplatform.tacospirekua" }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "tsconfigPaths": true
